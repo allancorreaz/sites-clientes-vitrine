@@ -42,3 +42,7 @@ Participação em projeto comercial com os serviços de construção e remodela�
 ---
 
 [Allan Corrêa](https://www.contatoallancorrea.com.br)
+
+## Privacidade
+
+Esta vitrine não coleta dados nem usa cookies próprios. A privacidade de cada site de cliente segue a política publicada no próprio site da empresa.
